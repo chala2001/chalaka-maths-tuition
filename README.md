@@ -3,7 +3,7 @@
 Website for my Grade 9 – 11 / O/L Mathematics classes, in English and Sinhala medium.
 Students can view and download model papers, marking schemes and worked answers for free.
 
-**Live:** _coming soon_
+
 
 ![Grade 10 · Grade 9](https://img.shields.io/badge/grades-9%20%C2%B7%2010%20%C2%B7%2011-1b2a4e) ![Medium](https://img.shields.io/badge/medium-English%20%C2%B7%20%E0%B7%83%E0%B7%92%E0%B6%82%E0%B7%84%E0%B6%BD-b8862f) ![Vercel](https://img.shields.io/badge/hosted%20on-Vercel-black)
 
