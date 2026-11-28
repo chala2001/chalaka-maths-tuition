@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="274" height="170" viewBox="0 0 274 170">
+<polygon points="48.0,100.0 168.0,100.0 168.0,130.0 48.0,130.0" stroke="#16182a" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="168.0" y1="100.0" x2="212.0" y2="74.0" stroke="#16182a" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="48.0" y1="100.0" x2="92.0" y2="74.0" stroke="#16182a" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="92.0" y1="74.0" x2="212.0" y2="74.0" stroke="#16182a" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="168.0" y1="130.0" x2="212.0" y2="104.0" stroke="#16182a" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="212.0" y1="74.0" x2="212.0" y2="104.0" stroke="#16182a" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="48.0" y1="130.0" x2="92.0" y2="104.0" stroke="#16182a" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="92.0" y1="104.0" x2="92.0" y2="74.0" stroke="#16182a" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="92.0" y1="104.0" x2="212.0" y2="104.0" stroke="#16182a" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+<path d="M88.0,87.0 A42,12 0 0 1 172.0,87.0" stroke="#16182a" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+<path d="M88.0,87.0 A42,12 0 0 0 172.0,87.0" stroke="#16182a" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="88.0" y1="87.0" x2="88.0" y2="27.0" stroke="#16182a" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="172.0" y1="87.0" x2="172.0" y2="27.0" stroke="#16182a" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="130.0" cy="27.0" rx="42" ry="12" stroke="#16182a" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="130.0" y1="27.0" x2="172.0" y2="27.0" stroke="#16182a" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="130.0" cy="27.0" r="1.8" fill="#16182a"/>
+<text x="151.0" y="23.0" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" fill="#16182a" stroke="#f3f5f9" stroke-width="3" paint-order="stroke">7 cm</text>
+<text x="178.0" y="61.0" text-anchor="start" font-family="Inter, Arial, sans-serif" font-size="11" fill="#16182a" stroke="#f3f5f9" stroke-width="3" paint-order="stroke">10 cm</text>
+<text x="108.0" y="144.0" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" fill="#16182a" stroke="#f3f5f9" stroke-width="3" paint-order="stroke">20 cm</text>
+<text x="42.0" y="119.0" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="11" fill="#16182a" stroke="#f3f5f9" stroke-width="3" paint-order="stroke">5 cm</text>
+<text x="200.0" y="123.0" text-anchor="start" font-family="Inter, Arial, sans-serif" font-size="11" fill="#16182a" stroke="#f3f5f9" stroke-width="3" paint-order="stroke">20 cm</text>
+</svg>

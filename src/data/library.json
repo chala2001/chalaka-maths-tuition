@@ -132,6 +132,28 @@
     "file": "/pdfs/grade-10/g10-en-mp06-scheme.pdf"
   },
   {
+    "id": "g10-en-solids-answers",
+    "title": "Solids (Volume & Surface Area) — Worked Answers",
+    "grade": 10,
+    "medium": "English",
+    "kind": "Worked Answers",
+    "topic": "Solids",
+    "number": null,
+    "pairOf": "g10-en-solids-tutorial",
+    "file": "/pdfs/grade-10/g10-en-solids-answers.pdf"
+  },
+  {
+    "id": "g10-en-solids-tutorial",
+    "title": "Solids (Volume & Surface Area) — Tutorial",
+    "grade": 10,
+    "medium": "English",
+    "kind": "Tutorial",
+    "topic": "Solids",
+    "number": null,
+    "pairOf": null,
+    "file": "/pdfs/grade-10/g10-en-solids-tutorial.pdf"
+  },
+  {
     "id": "g10-si-mp01-paper",
     "title": "Model Paper 01",
     "grade": 10,
@@ -262,6 +284,28 @@
     "number": 6,
     "pairOf": "g10-si-mp06-paper",
     "file": "/pdfs/grade-10/g10-si-mp06-scheme.pdf"
+  },
+  {
+    "id": "g10-si-solids-answers",
+    "title": "Solids (Volume & Surface Area) — Worked Answers",
+    "grade": 10,
+    "medium": "Sinhala",
+    "kind": "Worked Answers",
+    "topic": "Solids",
+    "number": null,
+    "pairOf": "g10-si-solids-tutorial",
+    "file": "/pdfs/grade-10/g10-si-solids-answers.pdf"
+  },
+  {
+    "id": "g10-si-solids-tutorial",
+    "title": "Solids (Volume & Surface Area) — Tutorial",
+    "grade": 10,
+    "medium": "Sinhala",
+    "kind": "Tutorial",
+    "topic": "Solids",
+    "number": null,
+    "pairOf": null,
+    "file": "/pdfs/grade-10/g10-si-solids-tutorial.pdf"
   },
   {
     "id": "g11-en-binomial-cubes-answers",
