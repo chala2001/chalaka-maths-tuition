@@ -264,6 +264,28 @@
     "file": "/pdfs/grade-10/g10-si-mp06-scheme.pdf"
   },
   {
+    "id": "g11-en-binomial-cubes-answers",
+    "title": "Binomial Cubes — Worked Answers",
+    "grade": 11,
+    "medium": "English",
+    "kind": "Worked Answers",
+    "topic": "Binomial Cubes",
+    "number": null,
+    "pairOf": "g11-en-binomial-cubes-tutorial",
+    "file": "/pdfs/grade-11/g11-en-binomial-cubes-answers.pdf"
+  },
+  {
+    "id": "g11-en-binomial-cubes-tutorial",
+    "title": "Binomial Cubes — Tutorial",
+    "grade": 11,
+    "medium": "English",
+    "kind": "Tutorial",
+    "topic": "Binomial Cubes",
+    "number": null,
+    "pairOf": null,
+    "file": "/pdfs/grade-11/g11-en-binomial-cubes-tutorial.pdf"
+  },
+  {
     "id": "g11-en-mp01-p1-scheme",
     "title": "Model Paper 01 — Paper I Marking Scheme",
     "grade": 11,
@@ -526,6 +548,28 @@
     "number": 6,
     "pairOf": null,
     "file": "/pdfs/grade-11/g11-en-mp06-p2.pdf"
+  },
+  {
+    "id": "g11-si-binomial-cubes-answers",
+    "title": "Binomial Cubes — Worked Answers",
+    "grade": 11,
+    "medium": "Sinhala",
+    "kind": "Worked Answers",
+    "topic": "Binomial Cubes",
+    "number": null,
+    "pairOf": "g11-si-binomial-cubes-tutorial",
+    "file": "/pdfs/grade-11/g11-si-binomial-cubes-answers.pdf"
+  },
+  {
+    "id": "g11-si-binomial-cubes-tutorial",
+    "title": "Binomial Cubes — Tutorial",
+    "grade": 11,
+    "medium": "Sinhala",
+    "kind": "Tutorial",
+    "topic": "Binomial Cubes",
+    "number": null,
+    "pairOf": null,
+    "file": "/pdfs/grade-11/g11-si-binomial-cubes-tutorial.pdf"
   },
   {
     "id": "g11-si-mp01-p1-scheme",
