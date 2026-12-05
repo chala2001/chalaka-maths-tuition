@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="140" viewBox="0 0 260 140">
+<path d="M15,95 A60,60 0 0 1 135,95 Z" stroke="#16182a" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<text x="75" y="112" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" fill="#16182a" stroke="#f3f5f9" stroke-width="3" paint-order="stroke">28 cm</text>
+<text x="75" y="132" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" fill="#16182a" stroke="#f3f5f9" stroke-width="3" paint-order="stroke">(a)</text>
+<path d="M170,95 H230 A60,60 0 0 0 170,35 Z" stroke="#16182a" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round" />
+<text x="200" y="112" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" fill="#16182a" stroke="#f3f5f9" stroke-width="3" paint-order="stroke">14 cm</text>
+<text x="200" y="132" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="11" fill="#16182a" stroke="#f3f5f9" stroke-width="3" paint-order="stroke">(b)</text>
+</svg>

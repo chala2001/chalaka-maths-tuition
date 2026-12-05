@@ -132,6 +132,28 @@
     "file": "/pdfs/grade-10/g10-en-mp06-scheme.pdf"
   },
   {
+    "id": "g10-en-perimeter-answers",
+    "title": "Perimeter — Worked Answers",
+    "grade": 10,
+    "medium": "English",
+    "kind": "Worked Answers",
+    "topic": "Perimeter",
+    "number": null,
+    "pairOf": "g10-en-perimeter-tutorial",
+    "file": "/pdfs/grade-10/g10-en-perimeter-answers.pdf"
+  },
+  {
+    "id": "g10-en-perimeter-tutorial",
+    "title": "Perimeter — Tutorial",
+    "grade": 10,
+    "medium": "English",
+    "kind": "Tutorial",
+    "topic": "Perimeter",
+    "number": null,
+    "pairOf": null,
+    "file": "/pdfs/grade-10/g10-en-perimeter-tutorial.pdf"
+  },
+  {
     "id": "g10-en-solids-answers",
     "title": "Solids (Volume & Surface Area) — Worked Answers",
     "grade": 10,
@@ -284,6 +306,28 @@
     "number": 6,
     "pairOf": "g10-si-mp06-paper",
     "file": "/pdfs/grade-10/g10-si-mp06-scheme.pdf"
+  },
+  {
+    "id": "g10-si-perimeter-answers",
+    "title": "Perimeter — Worked Answers",
+    "grade": 10,
+    "medium": "Sinhala",
+    "kind": "Worked Answers",
+    "topic": "Perimeter",
+    "number": null,
+    "pairOf": "g10-si-perimeter-tutorial",
+    "file": "/pdfs/grade-10/g10-si-perimeter-answers.pdf"
+  },
+  {
+    "id": "g10-si-perimeter-tutorial",
+    "title": "Perimeter — Tutorial",
+    "grade": 10,
+    "medium": "Sinhala",
+    "kind": "Tutorial",
+    "topic": "Perimeter",
+    "number": null,
+    "pairOf": null,
+    "file": "/pdfs/grade-10/g10-si-perimeter-tutorial.pdf"
   },
   {
     "id": "g10-si-solids-answers",
