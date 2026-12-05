@@ -308,6 +308,28 @@
     "file": "/pdfs/grade-10/g10-si-solids-tutorial.pdf"
   },
   {
+    "id": "g11-en-algebraic-fractions-answers",
+    "title": "Algebraic Fractions — Worked Answers",
+    "grade": 11,
+    "medium": "English",
+    "kind": "Worked Answers",
+    "topic": "Algebraic Fractions",
+    "number": null,
+    "pairOf": "g11-en-algebraic-fractions-tutorial",
+    "file": "/pdfs/grade-11/g11-en-algebraic-fractions-answers.pdf"
+  },
+  {
+    "id": "g11-en-algebraic-fractions-tutorial",
+    "title": "Algebraic Fractions — Tutorial",
+    "grade": 11,
+    "medium": "English",
+    "kind": "Tutorial",
+    "topic": "Algebraic Fractions",
+    "number": null,
+    "pairOf": null,
+    "file": "/pdfs/grade-11/g11-en-algebraic-fractions-tutorial.pdf"
+  },
+  {
     "id": "g11-en-binomial-cubes-answers",
     "title": "Binomial Cubes — Worked Answers",
     "grade": 11,
@@ -592,6 +614,28 @@
     "number": 6,
     "pairOf": null,
     "file": "/pdfs/grade-11/g11-en-mp06-p2.pdf"
+  },
+  {
+    "id": "g11-si-algebraic-fractions-answers",
+    "title": "Algebraic Fractions — Worked Answers",
+    "grade": 11,
+    "medium": "Sinhala",
+    "kind": "Worked Answers",
+    "topic": "Algebraic Fractions",
+    "number": null,
+    "pairOf": "g11-si-algebraic-fractions-tutorial",
+    "file": "/pdfs/grade-11/g11-si-algebraic-fractions-answers.pdf"
+  },
+  {
+    "id": "g11-si-algebraic-fractions-tutorial",
+    "title": "Algebraic Fractions — Tutorial",
+    "grade": 11,
+    "medium": "Sinhala",
+    "kind": "Tutorial",
+    "topic": "Algebraic Fractions",
+    "number": null,
+    "pairOf": null,
+    "file": "/pdfs/grade-11/g11-si-algebraic-fractions-tutorial.pdf"
   },
   {
     "id": "g11-si-binomial-cubes-answers",
