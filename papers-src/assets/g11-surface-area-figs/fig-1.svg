@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="175" viewBox="0 0 200 175">
+<line x1="90" y1="12" x2="44" y2="142" stroke="#16182a" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="90" y1="12" x2="136" y2="142" stroke="#16182a" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M44,142 A46,13 0 0 0 136,142" stroke="#16182a" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M44,142 A46,13 0 0 1 136,142" stroke="#16182a" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="90" y1="12" x2="90" y2="142" stroke="#16182a" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+<line x1="90" y1="142" x2="136" y2="142" stroke="#16182a" stroke-width="1.3" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="4 3"/>
+<circle cx="90" cy="142" r="1.8" fill="#16182a"/>
+<text x="85" y="82" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="11" fill="#16182a" stroke="#f3f5f9" stroke-width="3" paint-order="stroke">24 cm</text>
+<text x="140" y="146" text-anchor="start" font-family="Inter, Arial, sans-serif" font-size="11" fill="#16182a" stroke="#f3f5f9" stroke-width="3" paint-order="stroke">7 cm</text>
+<text x="121.0" y="70" text-anchor="start" font-family="Inter, Arial, sans-serif" font-size="11" fill="#16182a" stroke="#f3f5f9" stroke-width="3" paint-order="stroke">l</text>
+</svg>

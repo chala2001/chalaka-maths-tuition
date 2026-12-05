@@ -616,6 +616,28 @@
     "file": "/pdfs/grade-11/g11-en-mp06-p2.pdf"
   },
   {
+    "id": "g11-en-surface-area-answers",
+    "title": "Surface Area of Solids — Worked Answers",
+    "grade": 11,
+    "medium": "English",
+    "kind": "Worked Answers",
+    "topic": "Surface Area of Solids",
+    "number": null,
+    "pairOf": "g11-en-surface-area-tutorial",
+    "file": "/pdfs/grade-11/g11-en-surface-area-answers.pdf"
+  },
+  {
+    "id": "g11-en-surface-area-tutorial",
+    "title": "Surface Area of Solids — Tutorial",
+    "grade": 11,
+    "medium": "English",
+    "kind": "Tutorial",
+    "topic": "Surface Area of Solids",
+    "number": null,
+    "pairOf": null,
+    "file": "/pdfs/grade-11/g11-en-surface-area-tutorial.pdf"
+  },
+  {
     "id": "g11-si-algebraic-fractions-answers",
     "title": "Algebraic Fractions — Worked Answers",
     "grade": 11,
@@ -922,6 +944,28 @@
     "number": 6,
     "pairOf": null,
     "file": "/pdfs/grade-11/g11-si-mp06-p2.pdf"
+  },
+  {
+    "id": "g11-si-surface-area-answers",
+    "title": "Surface Area of Solids — Worked Answers",
+    "grade": 11,
+    "medium": "Sinhala",
+    "kind": "Worked Answers",
+    "topic": "Surface Area of Solids",
+    "number": null,
+    "pairOf": "g11-si-surface-area-tutorial",
+    "file": "/pdfs/grade-11/g11-si-surface-area-answers.pdf"
+  },
+  {
+    "id": "g11-si-surface-area-tutorial",
+    "title": "Surface Area of Solids — Tutorial",
+    "grade": 11,
+    "medium": "Sinhala",
+    "kind": "Tutorial",
+    "topic": "Surface Area of Solids",
+    "number": null,
+    "pairOf": null,
+    "file": "/pdfs/grade-11/g11-si-surface-area-tutorial.pdf"
   },
   {
     "id": "g9-en-algebraic-fractions-answers",
