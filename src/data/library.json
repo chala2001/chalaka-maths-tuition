@@ -1,5 +1,27 @@
 [
   {
+    "id": "g10-en-area-answers",
+    "title": "Area — Worked Answers",
+    "grade": 10,
+    "medium": "English",
+    "kind": "Worked Answers",
+    "topic": "Area",
+    "number": null,
+    "pairOf": "g10-en-area-tutorial",
+    "file": "/pdfs/grade-10/g10-en-area-answers.pdf"
+  },
+  {
+    "id": "g10-en-area-tutorial",
+    "title": "Area — Tutorial",
+    "grade": 10,
+    "medium": "English",
+    "kind": "Tutorial",
+    "topic": "Area",
+    "number": null,
+    "pairOf": null,
+    "file": "/pdfs/grade-10/g10-en-area-tutorial.pdf"
+  },
+  {
     "id": "g10-en-mp01-paper",
     "title": "Model Paper 01",
     "grade": 10,
@@ -174,6 +196,28 @@
     "number": null,
     "pairOf": null,
     "file": "/pdfs/grade-10/g10-en-solids-tutorial.pdf"
+  },
+  {
+    "id": "g10-si-area-answers",
+    "title": "Area — Worked Answers",
+    "grade": 10,
+    "medium": "Sinhala",
+    "kind": "Worked Answers",
+    "topic": "Area",
+    "number": null,
+    "pairOf": "g10-si-area-tutorial",
+    "file": "/pdfs/grade-10/g10-si-area-answers.pdf"
+  },
+  {
+    "id": "g10-si-area-tutorial",
+    "title": "Area — Tutorial",
+    "grade": 10,
+    "medium": "Sinhala",
+    "kind": "Tutorial",
+    "topic": "Area",
+    "number": null,
+    "pairOf": null,
+    "file": "/pdfs/grade-10/g10-si-area-tutorial.pdf"
   },
   {
     "id": "g10-si-mp01-paper",
