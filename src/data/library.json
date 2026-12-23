@@ -22,6 +22,28 @@
     "file": "/pdfs/grade-10/g10-en-area-tutorial.pdf"
   },
   {
+    "id": "g10-en-fractions-answers",
+    "title": "Fractions — Worked Answers",
+    "grade": 10,
+    "medium": "English",
+    "kind": "Worked Answers",
+    "topic": "Fractions",
+    "number": null,
+    "pairOf": "g10-en-fractions-tutorial",
+    "file": "/pdfs/grade-10/g10-en-fractions-answers.pdf"
+  },
+  {
+    "id": "g10-en-fractions-tutorial",
+    "title": "Fractions — Tutorial",
+    "grade": 10,
+    "medium": "English",
+    "kind": "Tutorial",
+    "topic": "Fractions",
+    "number": null,
+    "pairOf": null,
+    "file": "/pdfs/grade-10/g10-en-fractions-tutorial.pdf"
+  },
+  {
     "id": "g10-en-mp01-paper",
     "title": "Model Paper 01",
     "grade": 10,
@@ -218,6 +240,28 @@
     "number": null,
     "pairOf": null,
     "file": "/pdfs/grade-10/g10-si-area-tutorial.pdf"
+  },
+  {
+    "id": "g10-si-fractions-answers",
+    "title": "Fractions — Worked Answers",
+    "grade": 10,
+    "medium": "Sinhala",
+    "kind": "Worked Answers",
+    "topic": "Fractions",
+    "number": null,
+    "pairOf": "g10-si-fractions-tutorial",
+    "file": "/pdfs/grade-10/g10-si-fractions-answers.pdf"
+  },
+  {
+    "id": "g10-si-fractions-tutorial",
+    "title": "Fractions — Tutorial",
+    "grade": 10,
+    "medium": "Sinhala",
+    "kind": "Tutorial",
+    "topic": "Fractions",
+    "number": null,
+    "pairOf": null,
+    "file": "/pdfs/grade-10/g10-si-fractions-tutorial.pdf"
   },
   {
     "id": "g10-si-mp01-paper",
