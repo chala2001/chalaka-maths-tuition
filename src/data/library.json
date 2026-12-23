@@ -198,6 +198,28 @@
     "file": "/pdfs/grade-10/g10-en-perimeter-tutorial.pdf"
   },
   {
+    "id": "g10-en-sets-answers",
+    "title": "Sets — Worked Answers",
+    "grade": 10,
+    "medium": "English",
+    "kind": "Worked Answers",
+    "topic": "Sets",
+    "number": null,
+    "pairOf": "g10-en-sets-tutorial",
+    "file": "/pdfs/grade-10/g10-en-sets-answers.pdf"
+  },
+  {
+    "id": "g10-en-sets-tutorial",
+    "title": "Sets — Tutorial",
+    "grade": 10,
+    "medium": "English",
+    "kind": "Tutorial",
+    "topic": "Sets",
+    "number": null,
+    "pairOf": null,
+    "file": "/pdfs/grade-10/g10-en-sets-tutorial.pdf"
+  },
+  {
     "id": "g10-en-solids-answers",
     "title": "Solids (Volume & Surface Area) — Worked Answers",
     "grade": 10,
@@ -416,6 +438,28 @@
     "number": null,
     "pairOf": null,
     "file": "/pdfs/grade-10/g10-si-perimeter-tutorial.pdf"
+  },
+  {
+    "id": "g10-si-sets-answers",
+    "title": "Sets — Worked Answers",
+    "grade": 10,
+    "medium": "Sinhala",
+    "kind": "Worked Answers",
+    "topic": "Sets",
+    "number": null,
+    "pairOf": "g10-si-sets-tutorial",
+    "file": "/pdfs/grade-10/g10-si-sets-answers.pdf"
+  },
+  {
+    "id": "g10-si-sets-tutorial",
+    "title": "Sets — Tutorial",
+    "grade": 10,
+    "medium": "Sinhala",
+    "kind": "Tutorial",
+    "topic": "Sets",
+    "number": null,
+    "pairOf": null,
+    "file": "/pdfs/grade-10/g10-si-sets-tutorial.pdf"
   },
   {
     "id": "g10-si-solids-answers",
