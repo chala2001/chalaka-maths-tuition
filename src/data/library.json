@@ -44,6 +44,28 @@
     "file": "/pdfs/grade-10/g10-en-fractions-tutorial.pdf"
   },
   {
+    "id": "g10-en-graphs-answers",
+    "title": "Graphs — Worked Answers",
+    "grade": 10,
+    "medium": "English",
+    "kind": "Worked Answers",
+    "topic": "Graphs",
+    "number": null,
+    "pairOf": "g10-en-graphs-tutorial",
+    "file": "/pdfs/grade-10/g10-en-graphs-answers.pdf"
+  },
+  {
+    "id": "g10-en-graphs-tutorial",
+    "title": "Graphs — Tutorial",
+    "grade": 10,
+    "medium": "English",
+    "kind": "Tutorial",
+    "topic": "Graphs",
+    "number": null,
+    "pairOf": null,
+    "file": "/pdfs/grade-10/g10-en-graphs-tutorial.pdf"
+  },
+  {
     "id": "g10-en-mp01-paper",
     "title": "Model Paper 01",
     "grade": 10,
@@ -284,6 +306,28 @@
     "number": null,
     "pairOf": null,
     "file": "/pdfs/grade-10/g10-si-fractions-tutorial.pdf"
+  },
+  {
+    "id": "g10-si-graphs-answers",
+    "title": "Graphs — Worked Answers",
+    "grade": 10,
+    "medium": "Sinhala",
+    "kind": "Worked Answers",
+    "topic": "Graphs",
+    "number": null,
+    "pairOf": "g10-si-graphs-tutorial",
+    "file": "/pdfs/grade-10/g10-si-graphs-answers.pdf"
+  },
+  {
+    "id": "g10-si-graphs-tutorial",
+    "title": "Graphs — Tutorial",
+    "grade": 10,
+    "medium": "Sinhala",
+    "kind": "Tutorial",
+    "topic": "Graphs",
+    "number": null,
+    "pairOf": null,
+    "file": "/pdfs/grade-10/g10-si-graphs-tutorial.pdf"
   },
   {
     "id": "g10-si-mp01-paper",
